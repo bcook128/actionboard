@@ -1,0 +1,260 @@
+{
+  "description": {
+    "message": "Manage tagged mail and see completed actions."
+  },
+  "spaceTitle": {
+    "message": "ActionBoard"
+  },
+  "spaceError": {
+    "message": "Could not open ActionBoard."
+  },
+  "active": {
+    "message": "Active"
+  },
+  "completed": {
+    "message": "Completed"
+  },
+  "complete": {
+    "message": "Complete"
+  },
+  "search": {
+    "message": "Search actions"
+  },
+  "tag": {
+    "message": "Action tag"
+  },
+  "chooseTag": {
+    "message": "Choose a Thunderbird tag"
+  },
+  "accounts": {
+    "message": "Accounts"
+  },
+  "anyAccount": {
+    "message": "Any account"
+  },
+  "selectedAccounts": {
+    "message": "Selected accounts"
+  },
+  "folders": {
+    "message": "Folders"
+  },
+  "anyFolder": {
+    "message": "Any folder"
+  },
+  "selectedFolders": {
+    "message": "Selected folders"
+  },
+  "move": {
+    "message": "Move email after completion"
+  },
+  "destination": {
+    "message": "Choose a destination folder"
+  },
+  "cancel": {
+    "message": "Cancel"
+  },
+  "save": {
+    "message": "Save"
+  },
+  "settings": {
+    "message": "Settings"
+  },
+  "scopeError": {
+    "message": "Choose at least one item in each restricted list."
+  },
+  "configure": {
+    "message": "Create an ACTION tag in Thunderbird or choose an existing tag in Settings."
+  },
+  "empty": {
+    "message": "No messages need action."
+  },
+  "emptyHistory": {
+    "message": "No completed actions yet."
+  },
+  "busy": {
+    "message": "This action is already being completed."
+  },
+  "changed": {
+    "message": "The message or its tag changed. Refreshing the board."
+  },
+  "readError": {
+    "message": "No readable message body. The action remains active."
+  },
+  "saveError": {
+    "message": "Could not save history. The action remains active."
+  },
+  "tagError": {
+    "message": "Could not confirm tag removal. The action was not marked completed."
+  },
+  "restoreError": {
+    "message": "History could not be finalized. Check the message tag in Thunderbird."
+  },
+  "moveError": {
+    "message": "Completed, but the email could not be moved."
+  },
+  "noMatching": {
+    "message": "No matching messages"
+  },
+  "noSubject": {
+    "message": "(no subject)"
+  },
+  "fromPrefix": {
+    "message": "From: "
+  },
+  "unknown": {
+    "message": "(unknown)"
+  },
+  "loadingMessage": {
+    "message": "Loading message …"
+  },
+  "decryptionError": {
+    "message": "The message could not be decrypted."
+  },
+  "noBody": {
+    "message": "No displayable message text available."
+  },
+  "previewError": {
+    "message": "Could not load message preview: "
+  },
+  "previous": {
+    "message": "◀ Previous"
+  },
+  "currentWeek": {
+    "message": "This week"
+  },
+  "next": {
+    "message": "Next ▶"
+  },
+  "chooseWeek": {
+    "message": "Choose week"
+  },
+  "chooseWeekHint": {
+    "message": "Select a day to display its week"
+  },
+  "clearWeek": {
+    "message": "Clear weekly search"
+  },
+  "searchIn": {
+    "message": "Search in"
+  },
+  "all": {
+    "message": "All"
+  },
+  "from": {
+    "message": "From"
+  },
+  "subject": {
+    "message": "Subject"
+  },
+  "folderView": {
+    "message": "Message layout"
+  },
+  "viewList": {
+    "message": "List"
+  },
+  "viewGroups": {
+    "message": "Grouped by folder"
+  },
+  "collapseDayFolders": {
+    "message": "Collapse all folders for this day"
+  },
+  "expandDayFolders": {
+    "message": "Expand all folders for this day"
+  },
+  "visibleDays": {
+    "message": "Visible weekdays in week view"
+  },
+  "unknownFolder": {
+    "message": "Unknown folder"
+  },
+  "unnamedFile": {
+    "message": "(unnamed file)"
+  },
+  "attachmentsLabel": {
+    "message": "$1 attachments: $2"
+  },
+  "attachmentError": {
+    "message": "Could not load attachments: "
+  },
+  "monday": {
+    "message": "Monday"
+  },
+  "tuesday": {
+    "message": "Tuesday"
+  },
+  "wednesday": {
+    "message": "Wednesday"
+  },
+  "thursday": {
+    "message": "Thursday"
+  },
+  "friday": {
+    "message": "Friday"
+  },
+  "saturday": {
+    "message": "Saturday"
+  },
+  "sunday": {
+    "message": "Sunday"
+  },
+  "filterPlaceholder": {
+    "message": "Filter messages …"
+  },
+  "filterDay": {
+    "message": "Filter messages for $1"
+  },
+  "filterHint": {
+    "message": "Filter by subject, sender or recipient"
+  },
+  "clearDay": {
+    "message": "Clear daily filter"
+  },
+  "clearDayLabel": {
+    "message": "Clear filter for $1"
+  },
+  "sent": {
+    "message": "Sent"
+  },
+  "received": {
+    "message": "Received"
+  },
+  "unread": {
+    "message": "Unread"
+  },
+  "starred": {
+    "message": "Starred"
+  },
+  "toPrefix": {
+    "message": "To: "
+  },
+  "openError": {
+    "message": "Could not open message: "
+  },
+  "newest": {
+    "message": "Newest first"
+  },
+  "oldest": {
+    "message": "Oldest first"
+  },
+  "sortTitle": {
+    "message": "$1 – click for: $2"
+  },
+  "sortLabel": {
+    "message": "$1: $2. Switch to $3"
+  },
+  "noMessages": {
+    "message": "No messages"
+  },
+  "inbox": {
+    "message": "Inbox"
+  },
+  "allDates": {
+    "message": "All dates"
+  },
+  "remaining": {
+    "message": "$1 shown · $2 remaining across all dates"
+  },
+  "finishedCount": {
+    "message": "$1 shown · $2 completed"
+  }
+}

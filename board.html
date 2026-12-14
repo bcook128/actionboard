@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>ActionBoard</title>
+<link id="boardIcon" rel="icon" href="checkList-light.svg">
+<link rel="stylesheet" href="board.css">
+</head>
+<body>
+<header>
+    <button id="prev" data-i18n="previous">◀ Vorherige</button>
+    <button id="today" data-i18n="currentWeek">Diese Woche</button>
+    <button id="next" data-i18n="next">Nächste ▶</button>
+    <input id="range" type="date" aria-label="Woche auswählen" data-i18n-aria-label="chooseWeek" title="Tag auswählen, um die zugehörige Woche anzuzeigen" data-i18n-title="chooseWeekHint">
+    <button id="allDates" data-i18n="allDates"></button>
+    <div class="week-search" role="search" aria-label="Wochensuche" data-i18n-aria-label="search">
+      <div class="week-filter-field">
+        <input id="weekFilter" type="search" aria-label="Woche durchsuchen" data-i18n-aria-label="search" placeholder="Diese Woche durchsuchen …" data-i18n-placeholder="search">
+        <button id="weekFilterReset" type="button" title="Wochensuche leeren" data-i18n-title="clearWeek" aria-label="Wochensuche leeren" data-i18n-aria-label="clearWeek" hidden>×</button>
+      </div>
+      <select id="weekFilterField" aria-label="Suchen in" data-i18n-aria-label="searchIn">
+        <option value="all" data-i18n="all">Alles</option>
+        <option value="from" data-i18n="from">Von</option>
+        <option value="subject" data-i18n="subject">Betreff</option>
+      </select>
+    </div>
+    <button id="active" aria-pressed="true" data-i18n="active"></button>
+    <button id="completed" aria-pressed="false" data-i18n="completed"></button>
+    <button id="settings" disabled aria-haspopup="dialog">⚙ <span data-i18n="settings"></span></button>
+  </header>
+  <div id="status" role="status"></div>
+<div id="error" role="alert" hidden></div>
+<div id="warning" role="alert" hidden><span></span> <button id="dismiss">×</button></div>
+<main id="board"></main>
+<dialog id="dialog" aria-labelledby="title">
+<form id="preferences">
+  <h2 id="title" data-i18n="settings"></h2>
+  <label><span data-i18n="tag"></span> <select required id="tag"></select></label>
+  <label><span data-i18n="folderView"></span>
+    <select id="folderView"><option value="list" data-i18n="viewList"></option><option value="groups" data-i18n="viewGroups"></option></select>
+  </label>
+  <fieldset><legend data-i18n="visibleDays"></legend><div id="dayPicker"></div></fieldset>
+  <fieldset>
+    <legend data-i18n="accounts"></legend>
+    <label><input type="radio" name="accounts" id="anyAccount"><span data-i18n="anyAccount"></span></label>
+    <label><input type="radio" name="accounts" id="limitAccounts"><span data-i18n="selectedAccounts"></span></label>
+    <div class="choices" id="accountList"></div>
+  </fieldset>
+  <fieldset>
+    <legend data-i18n="folders"></legend>
+    <label><input type="radio" name="folders" id="anyFolder"><span data-i18n="anyFolder"></span></label>
+    <label><input type="radio" name="folders" id="limitFolders"><span data-i18n="selectedFolders"></span></label>
+    <div class="choices" id="folderList"></div>
+  </fieldset>
+  <label><input type="checkbox" id="move"><span data-i18n="move"></span></label>
+  <select required id="destination" data-i18n-aria-label="destination"></select>
+  <p id="problem" role="alert"></p>
+  <footer><button type="button" id="cancel" data-i18n="cancel"></button>
+    <button class="primary" data-i18n="save"></button></footer>
+</form>
+</dialog>
+<aside id="messagePreview" hidden>
+  <button id="previewClose">×</button>
+  <h3 id="previewSubject"></h3><div id="previewFrom"></div><div id="previewBody"></div>
+</aside>
+<script src="i18n.js"></script>
+<script src="theme.js"></script>
+<script src="body.js"></script>
+<script src="preview.js"></script>
+<script src="messages.js"></script>
+<script src="history.js"></script>
+<script src="settings.js"></script>
+<script src="columns.js"></script>
+<script src="board.js"></script>
+</body>
+</html>

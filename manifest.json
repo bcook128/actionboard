@@ -1,0 +1,13 @@
+{
+  "manifest_version": 2,
+  "name": "ActionBoard",
+  "description": "__MSG_description__",
+  "version": "1.2.3",
+  "browser_specific_settings": {
+    "gecko": {"id": "actionboard@brad.local", "strict_min_version": "115.0"}
+  },
+  "permissions": ["accountsRead", "messagesRead", "messagesUpdate", "messagesMove", "storage"],
+  "icons": {"16":"icon-auto.svg", "32":"icon-auto.svg"},
+  "background": {"scripts":["i18n.js","body.js","messages.js","history.js","completion.js","background.js"]},
+  "default_locale":"en"
+}

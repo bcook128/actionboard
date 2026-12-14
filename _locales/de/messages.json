@@ -1,0 +1,260 @@
+{
+  "description": {
+    "message": "Markierte Nachrichten bearbeiten und erledigte Aufgaben anzeigen."
+  },
+  "spaceTitle": {
+    "message": "ActionBoard"
+  },
+  "spaceError": {
+    "message": "ActionBoard konnte nicht geöffnet werden."
+  },
+  "active": {
+    "message": "Offen"
+  },
+  "completed": {
+    "message": "Erledigt"
+  },
+  "complete": {
+    "message": "Erledigen"
+  },
+  "search": {
+    "message": "Aufgaben suchen"
+  },
+  "tag": {
+    "message": "Schlagwort"
+  },
+  "chooseTag": {
+    "message": "Thunderbird-Schlagwort auswählen"
+  },
+  "accounts": {
+    "message": "Konten"
+  },
+  "anyAccount": {
+    "message": "Alle Konten"
+  },
+  "selectedAccounts": {
+    "message": "Ausgewählte Konten"
+  },
+  "folders": {
+    "message": "Ordner"
+  },
+  "anyFolder": {
+    "message": "Alle Ordner"
+  },
+  "selectedFolders": {
+    "message": "Ausgewählte Ordner"
+  },
+  "move": {
+    "message": "E-Mail nach dem Erledigen verschieben"
+  },
+  "destination": {
+    "message": "Zielordner auswählen"
+  },
+  "cancel": {
+    "message": "Abbrechen"
+  },
+  "save": {
+    "message": "Speichern"
+  },
+  "settings": {
+    "message": "Einstellungen"
+  },
+  "scopeError": {
+    "message": "Wählen Sie in jeder eingeschränkten Liste mindestens einen Eintrag aus."
+  },
+  "configure": {
+    "message": "Erstellen Sie in Thunderbird das Schlagwort ACTION oder wählen Sie in den Einstellungen ein vorhandenes Schlagwort."
+  },
+  "empty": {
+    "message": "Keine offenen Aufgaben."
+  },
+  "emptyHistory": {
+    "message": "Noch keine erledigten Aufgaben."
+  },
+  "busy": {
+    "message": "Diese Aufgabe wird bereits bearbeitet."
+  },
+  "changed": {
+    "message": "Nachricht oder Schlagwort geändert. Die Ansicht wird aktualisiert."
+  },
+  "readError": {
+    "message": "Kein lesbarer Nachrichtentext. Die Aufgabe bleibt offen."
+  },
+  "saveError": {
+    "message": "Verlauf konnte nicht gespeichert werden. Die Aufgabe bleibt offen."
+  },
+  "tagError": {
+    "message": "Entfernen des Schlagworts nicht bestätigt. Die Aufgabe wurde nicht als erledigt markiert."
+  },
+  "restoreError": {
+    "message": "Verlauf konnte nicht abgeschlossen werden. Prüfen Sie das Schlagwort in Thunderbird."
+  },
+  "moveError": {
+    "message": "Erledigt, aber die E-Mail konnte nicht verschoben werden."
+  },
+  "noMatching": {
+    "message": "Keine passenden Mails"
+  },
+  "noSubject": {
+    "message": "(kein Betreff)"
+  },
+  "fromPrefix": {
+    "message": "Von: "
+  },
+  "unknown": {
+    "message": "(unbekannt)"
+  },
+  "loadingMessage": {
+    "message": "Lade Nachricht …"
+  },
+  "decryptionError": {
+    "message": "Die Nachricht konnte nicht entschlüsselt werden."
+  },
+  "noBody": {
+    "message": "Kein darstellbarer Nachrichtentext verfügbar."
+  },
+  "previewError": {
+    "message": "Nachrichtenvorschau konnte nicht geladen werden: "
+  },
+  "previous": {
+    "message": "◀ Vorherige"
+  },
+  "currentWeek": {
+    "message": "Diese Woche"
+  },
+  "next": {
+    "message": "Nächste ▶"
+  },
+  "chooseWeek": {
+    "message": "Woche auswählen"
+  },
+  "chooseWeekHint": {
+    "message": "Tag auswählen, um die zugehörige Woche anzuzeigen"
+  },
+  "clearWeek": {
+    "message": "Wochensuche leeren"
+  },
+  "searchIn": {
+    "message": "Suchen in"
+  },
+  "all": {
+    "message": "Alles"
+  },
+  "from": {
+    "message": "Von"
+  },
+  "subject": {
+    "message": "Betreff"
+  },
+  "folderView": {
+    "message": "Maildarstellung"
+  },
+  "viewList": {
+    "message": "Liste"
+  },
+  "viewGroups": {
+    "message": "Nach Ordnern gruppiert"
+  },
+  "collapseDayFolders": {
+    "message": "Alle Ordner dieses Tages zuklappen"
+  },
+  "expandDayFolders": {
+    "message": "Alle Ordner dieses Tages aufklappen"
+  },
+  "visibleDays": {
+    "message": "Sichtbare Tage in der Wochenansicht"
+  },
+  "unknownFolder": {
+    "message": "Unbekannter Ordner"
+  },
+  "unnamedFile": {
+    "message": "(ohne Dateinamen)"
+  },
+  "attachmentsLabel": {
+    "message": "$1 Anhänge: $2"
+  },
+  "attachmentError": {
+    "message": "Anhänge konnten nicht geladen werden: "
+  },
+  "monday": {
+    "message": "Montag"
+  },
+  "tuesday": {
+    "message": "Dienstag"
+  },
+  "wednesday": {
+    "message": "Mittwoch"
+  },
+  "thursday": {
+    "message": "Donnerstag"
+  },
+  "friday": {
+    "message": "Freitag"
+  },
+  "saturday": {
+    "message": "Samstag"
+  },
+  "sunday": {
+    "message": "Sonntag"
+  },
+  "filterPlaceholder": {
+    "message": "Mails filtern …"
+  },
+  "filterDay": {
+    "message": "Mails am $1 filtern"
+  },
+  "filterHint": {
+    "message": "Nach Betreff, Absender oder Empfänger filtern"
+  },
+  "clearDay": {
+    "message": "Tagesfilter leeren"
+  },
+  "clearDayLabel": {
+    "message": "Filter für $1 leeren"
+  },
+  "sent": {
+    "message": "Gesendet"
+  },
+  "received": {
+    "message": "Empfangen"
+  },
+  "unread": {
+    "message": "Ungelesen"
+  },
+  "starred": {
+    "message": "Mit Stern markiert"
+  },
+  "toPrefix": {
+    "message": "An: "
+  },
+  "openError": {
+    "message": "Fehler beim Öffnen der Mail: "
+  },
+  "newest": {
+    "message": "Neueste zuerst"
+  },
+  "oldest": {
+    "message": "Älteste zuerst"
+  },
+  "sortTitle": {
+    "message": "$1 – klicken für: $2"
+  },
+  "sortLabel": {
+    "message": "$1: $2. Umschalten auf $3"
+  },
+  "noMessages": {
+    "message": "Keine Mails"
+  },
+  "inbox": {
+    "message": "Posteingang"
+  },
+  "allDates": {
+    "message": "Alle Tage"
+  },
+  "remaining": {
+    "message": "$1 angezeigt · $2 insgesamt offen"
+  },
+  "finishedCount": {
+    "message": "$1 angezeigt · $2 erledigt"
+  }
+}
